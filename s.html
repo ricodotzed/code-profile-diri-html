@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Profil Saya
+        </title>     
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+        <style>
+            body {
+                /* LANGKAH 2: Terapkan font baru dan fallback-nya */
+                font-family: 'Roboto', sans-serif; 
+                text-align: center;
+            }
+
+            .paragraf-deskripsi {
+                max-width: 70ch;
+                margin: 0 auto;  
+                text-align: left;
+            }
+
+            .form-container {
+                border: 1px solid #ccc;
+                padding: 20px;
+                margin-top: 20px;
+                border-radius: 8px;
+                display: inline-block; 
+                text-align: left; 
+            }
+            .form-group {
+                margin-bottom: 15px; 
+            }
+            .form-group label {
+                display: block; 
+                margin-bottom: 5px;
+            }
+            .form-group input[type="text"],
+            .form-group input[type="email"] {
+                width: 95%; 
+                padding: 8px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+            .form-group input[type="submit"] {
+                padding: 10px 20px;
+                border: none;
+                background-color: #4CAF50; 
+                color: white;
+                border-radius: 4px;
+                cursor: pointer;
+            }
+            .form-group input[type="submit"]:hover {
+                background-color: #45a049;
+            }
+            fieldset {
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+            legend {
+                padding: 0 10px;
+                font-weight: bold;
+            }
+            
+            table, ol {
+                display: inline-block; 
+                text-align: left; 
+                margin-top: 10px;
+            }
+        </style>
+    </head>
+
+    <body> 
+        <h1>Profil Sinurat, Federico</h1>    
+        <h3>Deskripsi Diri</h3>
+        <p class="paragraf-deskripsi">
+            Halo perkenalkan nama saya Sinurat, Federico. Saya merupakan mahasiswa teknik informatika ITS angkatan 2024 dengan nrp 5025241244.
+            Saya lahir pada tanggal 23 Februari 2006 di Bandung. Saya merupakan anak pertama di keluarga saya dan memiliki 2 adik. Saya memiliki rambut
+            yang hitam, tinggi saya 177 cm, dan berat saya 55 kg. 
+        </p>
+
+        <div>
+             <img src="c:\Users\Federico Sinurat\Downloads\fotoprofil.jpg" alt="Foto Profil Federico Sinurat" width="150">
+        </div>
+
+        <h3>Hobi saya:</h3>
+        <ol>
+            <li>Main game</li>
+            <li>Mendengarkan musik</li>
+            <li>Nonton</li>
+        </ol>
+
+        <h3>Riwayat Pendidikan</h3>
+        <table border="1">
+            <tr>
+                <th>Jenjang</th>
+                <th>Nama Institusi</th>
+            </tr>
+            <tr>
+                <td>SD</td>
+                <td>Cahaya Harapan</td>
+            </tr>
+            <tr>
+                <td>SMP</td>
+                <td>BPK Penabur Harapan Indah</td>
+            </tr>
+            <tr>
+                <td>SMA</td>
+                <td>SMAN 10 Kota Bekasi</td>
+            </tr>
+            <tr>
+                <td>Kuliah</td>
+                <td>Institut Teknologi Sepuluh Nopember</td>
+            </tr>
+        </table>
+        
+        <h3>Kontak</h3>
+        <div class="form-container">
+            <form>
+                <div class="form-group">
+                    <label for="nama">Nama:</label>
+                    <input type="text" id="nama" name="nama">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+            </form> 
+        </div> 
+        
+        <h3>
+            Sosial Media 
+            <div><a href="https://www.instagram.com/federicosinurat?igsh=d2dhcmgxNzZybDc2&utm_source=qr" target="_blank">Instagram</a></div>
+        </h3>
+
+    </body> 
+</html>
